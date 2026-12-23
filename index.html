@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b2b">
+  <title>Bible Order Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="site-header">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div class="brand-copy">
+        <p class="eyebrow">BIBLE GAME COLLECTION</p>
+        <h1>Bible Order <span>Challenge</span></h1>
+        <p class="tagline">Put your Bible knowledge in the right order.</p>
+      </div>
+    </header>
+
+    <section id="home-screen" class="screen">
+      <div class="intro-panel">
+        <p class="eyebrow">THINK · SORT · DISCOVER</p>
+        <h2>Can you put it in order?</h2>
+        <p>Choose a Bible list, arrange the scrambled answers, and see how many you can lock into place in just three submissions.</p>
+      </div>
+      <div class="section-heading">
+        <div><p class="eyebrow">CHOOSE YOUR CHALLENGE</p><h2>Bible lists</h2></div>
+        <span id="challenge-count" class="count-pill"></span>
+      </div>
+      <div id="challenge-grid" class="challenge-grid"></div>
+      <p class="home-note">More challenges can be added as the collection grows.</p>
+    </section>
+
+    <section id="game-screen" class="screen hidden">
+      <button id="back-button" class="back-button" type="button">← All challenges</button>
+      <div class="game-heading">
+        <div>
+          <p id="game-category" class="eyebrow"></p>
+          <h2 id="game-title"></h2>
+          <p id="game-reference" class="reference"></p>
+        </div>
+        <div class="attempt-box" aria-live="polite">
+          <span class="attempt-label">SUBMISSIONS LEFT</span>
+          <div id="attempt-dots" class="attempt-dots"></div>
+        </div>
+      </div>
+      <div class="instructions">
+        <span class="instruction-icon">↕</span>
+        <p>Drag the answers into the correct order. You can also use the arrow buttons. The numbered spaces stay fixed.</p>
+      </div>
+      <div id="progress-line" class="progress-line"></div>
+      <div id="answer-list" class="answer-list" aria-label="Reorder the answers"></div>
+      <div class="game-actions">
+        <p id="feedback" class="feedback" aria-live="polite">Arrange the answers, then submit your order.</p>
+        <button id="submit-button" class="primary-button" type="button">Submit order <span>→</span></button>
+      </div>
+      <p class="rules-note">Correct answers lock in place. Each incorrect submission uses one attempt.</p>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <div id="result-symbol" class="result-symbol">✦</div>
+      <p id="result-eyebrow" class="eyebrow"></p>
+      <h2 id="result-title"></h2>
+      <p id="result-message" class="result-message"></p>
+      <div class="answer-reveal">
+        <div class="reveal-heading">
+          <div><p class="eyebrow">THE CORRECT ORDER</p><h3 id="reveal-title"></h3></div>
+          <span id="reveal-reference" class="reference"></span>
+        </div>
+        <ol id="reveal-list"></ol>
+      </div>
+      <div class="result-actions">
+        <button id="play-again-button" class="primary-button" type="button">Play again <span>↻</span></button>
+        <button id="choose-another-button" class="secondary-button" type="button">Choose another challenge</button>
+      </div>
+    </section>
+
+    <footer class="site-footer">A little Bible knowledge goes a long way. <span>✦</span></footer>
+  </main>
+  <script src="lists.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
